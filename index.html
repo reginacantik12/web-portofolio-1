@@ -1,0 +1,755 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Regina Auva Iris Eirena | Future Portfolio 2036</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700;800&amp;family=Inter:wght@300;400;500;600&amp;family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@100..900&amp;family=Playfair+Display:wght@100..900&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "surface-bright": "#39393b",
+                    "on-surface-variant": "#c6c6cd",
+                    "outline": "#909097",
+                    "surface-container": "#1f1f21",
+                    "surface-variant": "#353436",
+                    "outline-variant": "#45464d",
+                    "on-tertiary-fixed-variant": "#574425",
+                    "inverse-primary": "#565e74",
+                    "on-secondary-container": "#aeb9d0",
+                    "surface-container-low": "#1b1b1d",
+                    "inverse-on-surface": "#303032",
+                    "on-tertiary-fixed": "#271901",
+                    "on-tertiary": "#3e2d11",
+                    "secondary-fixed": "#d8e3fb",
+                    "primary-fixed": "#dae2fd",
+                    "on-tertiary-container": "#957d5a",
+                    "tertiary-fixed": "#fcdeb5",
+                    "surface-container-lowest": "#0e0e10",
+                    "on-primary-container": "#798098",
+                    "on-surface": "#e4e2e4",
+                    "on-primary-fixed-variant": "#3f465c",
+                    "primary-fixed-dim": "#bec6e0",
+                    "on-primary": "#283044",
+                    "surface-container-high": "#2a2a2b",
+                    "on-error-container": "#ffdad6",
+                    "on-secondary-fixed-variant": "#3c475a",
+                    "tertiary-container": "#231500",
+                    "on-primary-fixed": "#131b2e",
+                    "error": "#ffb4ab",
+                    "on-secondary-fixed": "#111c2d",
+                    "surface-container-highest": "#353436",
+                    "on-background": "#e4e2e4",
+                    "secondary-container": "#3e495d",
+                    "secondary": "#bcc7de",
+                    "secondary-fixed-dim": "#bcc7de",
+                    "on-error": "#690005",
+                    "tertiary": "#dec29a",
+                    "on-secondary": "#263143",
+                    "error-container": "#93000a",
+                    "tertiary-fixed-dim": "#dec29a",
+                    "background": "#131315",
+                    "primary-container": "#0f172a",
+                    "surface-dim": "#131315",
+                    "surface-tint": "#bec6e0",
+                    "primary": "#bec6e0",
+                    "inverse-surface": "#e4e2e4",
+                    "surface": "#131315"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "0.5rem",
+                    "xl": "0.75rem",
+                    "full": "9999px"
+            },
+            "spacing": {
+                    "margin-desktop": "80px",
+                    "unit": "8px",
+                    "gutter": "32px",
+                    "container-max": "1440px",
+                    "margin-mobile": "24px"
+            },
+            "fontFamily": {
+                    "headline-lg": ["Playfair Display"],
+                    "body-md": ["Inter"],
+                    "display-lg": ["Playfair Display"],
+                    "label-sm": ["Inter"],
+                    "body-lg": ["Inter"],
+                    "display-lg-mobile": ["Playfair Display"],
+                    "headline-xl": ["Playfair Display"]
+            },
+            "fontSize": {
+                    "headline-lg": ["32px", {"lineHeight": "1.3", "fontWeight": "600"}],
+                    "body-md": ["16px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                    "display-lg": ["72px", {"lineHeight": "1.1", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                    "label-sm": ["12px", {"lineHeight": "1.0", "letterSpacing": "0.1em", "fontWeight": "600"}],
+                    "body-lg": ["18px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                    "display-lg-mobile": ["48px", {"lineHeight": "1.1", "fontWeight": "700"}],
+                    "headline-xl": ["48px", {"lineHeight": "1.2", "fontWeight": "600"}]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        body {
+            background-color: #131315;
+            color: #e4e2e4;
+            scroll-behavior: smooth;
+        }
+        .glass-panel {
+            background: rgba(188, 199, 222, 0.05);
+            backdrop-filter: blur(20px);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.5);
+        }
+        .gold-glow {
+            text-shadow: 0 0 15px rgba(222, 194, 154, 0.4);
+        }
+        .reveal {
+            opacity: 0;
+            transform: translateY(30px);
+            transition: all 0.8s ease-out;
+        }
+        .reveal.active {
+            opacity: 1;
+            transform: translateY(0);
+        }
+        .timeline-line {
+            background: linear-gradient(90deg, transparent, #dec29a, transparent);
+        }
+        .nav-blur {
+            backdrop-filter: blur(12px);
+            background-color: rgba(15, 23, 42, 0.7);
+        }
+        .mask-gradient {
+            mask-image: linear-gradient(to right, transparent, black 10%, black 90%, transparent);
+        }
+    </style>
+</head>
+<body class="font-body-md overflow-x-hidden">
+<!-- TopNavBar -->
+<nav class="fixed top-0 w-full z-50 border-b border-on-surface/10 nav-blur">
+<div class="flex justify-between items-center h-20 px-margin-desktop max-w-container-max mx-auto">
+<span class="font-headline-lg text-headline-lg font-bold text-tertiary tracking-tighter">Regina Auva Iris Eirena</span>
+<div class="hidden md:flex gap-8 items-center">
+<a class="font-body-md text-body-md text-on-surface-variant hover:text-tertiary transition-all duration-300" href="#portfolio">Portfolio</a>
+<a class="font-body-md text-body-md text-on-surface-variant hover:text-tertiary transition-all duration-300" href="#vision">Vision</a>
+<a class="font-body-md text-body-md text-on-surface-variant hover:text-tertiary transition-all duration-300" href="#timeline">Timeline</a>
+<a class="font-body-md text-body-md text-on-surface-variant hover:text-tertiary transition-all duration-300" href="#expertise">Expertise</a>
+<a class="font-body-md text-body-md text-on-surface-variant hover:text-tertiary transition-all duration-300" href="#connect">Connect</a>
+<button class="bg-tertiary text-on-tertiary px-6 py-2 rounded-full font-label-sm uppercase tracking-widest hover:-translate-y-0.5 active:scale-95 transition-transform">Future Portfolio 2036</button>
+</div>
+<button class="md:hidden text-tertiary"><span class="material-symbols-outlined">menu</span></button>
+</div>
+</nav>
+<!-- Hero Section -->
+<section class="relative h-screen flex items-center justify-center overflow-hidden bg-primary-container">
+<!-- STITCH_SHADER_START:ANIMATION_4 class="absolute inset-0 w-full h-full opacity-40" -->
+<div class="absolute inset-0 w-full h-full opacity-40" style="display:block;">
+<canvas id="shader-canvas-ANIMATION_4" style="display:block;width:100%;height:100%"></canvas>
+<script>
+(function() {
+  const canvas = document.getElementById('shader-canvas-ANIMATION_4');
+
+  // Sync the WebGL drawing-buffer size with the CSS-driven layout size.
+  // This fires on initial layout and whenever the element is resized.
+  function syncSize() {
+    const w = canvas.clientWidth  || 1280;
+    const h = canvas.clientHeight || 720;
+    if (canvas.width !== w || canvas.height !== h) {
+      canvas.width  = w;
+      canvas.height = h;
+    }
+  }
+  if (typeof ResizeObserver !== 'undefined') {
+    new ResizeObserver(syncSize).observe(canvas);
+  }
+  syncSize();
+
+  const gl = canvas.getContext('webgl') || canvas.getContext('experimental-webgl');
+  if (!gl) return;
+  const vs = `attribute vec2 a_position;
+varying vec2 v_texCoord;
+void main() {
+  v_texCoord = a_position * 0.5 + 0.5;
+  gl_Position = vec4(a_position, 0.0, 1.0);
+}`;
+  const fs = `precision highp float;
+uniform float u_time;
+uniform vec2 u_resolution;
+varying vec2 v_texCoord;
+
+void main() {
+    vec2 uv = v_texCoord;
+    
+    // Create a flowing, liquid gold effect
+    float noise = sin(uv.x * 3.0 + u_time * 0.5) * cos(uv.y * 3.0 + u_time * 0.5);
+    noise += sin(uv.x * 6.0 - u_time * 0.7) * cos(uv.y * 6.0 + u_time * 0.3) * 0.5;
+    
+    vec3 color1 = vec3(0.05, 0.09, 0.16); // Dark Navy #0F172A
+    vec3 color2 = vec3(0.83, 0.69, 0.22); // Accent Gold #D4AF37
+    
+    float mask = smoothstep(-0.5, 0.5, noise);
+    vec3 finalColor = mix(color1, color2 * 0.2, mask); // Subtle gold flows
+    
+    // Add some "gold dust" shimmer
+    float shimmer = fract(sin(dot(uv + u_time * 0.01, vec2(12.9898, 78.233))) * 43758.5453);
+    if (shimmer > 0.995) finalColor += color2 * 0.5;
+
+    gl_FragColor = vec4(finalColor, 1.0);
+}`;
+  function cs(type, src) {
+    const s = gl.createShader(type);
+    gl.shaderSource(s, src);
+    gl.compileShader(s);
+    return s;
+  }
+  const prog = gl.createProgram();
+  gl.attachShader(prog, cs(gl.VERTEX_SHADER, vs));
+  gl.attachShader(prog, cs(gl.FRAGMENT_SHADER, fs));
+  gl.linkProgram(prog);
+  gl.useProgram(prog);
+  const buf = gl.createBuffer();
+  gl.bindBuffer(gl.ARRAY_BUFFER, buf);
+  gl.bufferData(gl.ARRAY_BUFFER, new Float32Array([-1,-1, 1,-1, -1,1, 1,1]), gl.STATIC_DRAW);
+  const pos = gl.getAttribLocation(prog, 'a_position');
+  gl.enableVertexAttribArray(pos);
+  gl.vertexAttribPointer(pos, 2, gl.FLOAT, false, 0, 0);
+  const uTime = gl.getUniformLocation(prog, 'u_time');
+  const uRes = gl.getUniformLocation(prog, 'u_resolution');
+  const uMouse = gl.getUniformLocation(prog, 'u_mouse');
+
+  // u_mouse is in pixel coordinates matching u_resolution (ShaderToy convention).
+  // Shaders that need normalized coords should use: u_mouse / u_resolution.
+  let mouse = { x: canvas.width / 2, y: canvas.height / 2 };
+  window.addEventListener('mousemove', (event) => {
+    const rect = canvas.getBoundingClientRect();
+    if (rect.width && rect.height) {
+      const nx = (event.clientX - rect.left) / rect.width;
+      const ny = 1.0 - (event.clientY - rect.top) / rect.height;
+      mouse.x = nx * canvas.width;
+      mouse.y = ny * canvas.height;
+    }
+  });
+
+  function render(t) {
+    if (typeof ResizeObserver === 'undefined') syncSize();
+    gl.viewport(0, 0, canvas.width, canvas.height);
+    if (uTime) gl.uniform1f(uTime, t * 0.001);
+    if (uRes) gl.uniform2f(uRes, canvas.width, canvas.height);
+    if (uMouse) gl.uniform2f(uMouse, mouse.x, mouse.y);
+    gl.drawArrays(gl.TRIANGLE_STRIP, 0, 4);
+    requestAnimationFrame(render);
+  }
+  render(0);
+})();
+</script>
+</div>
+<!-- STITCH_SHADER_END:ANIMATION_4 -->
+<div class="container mx-auto px-margin-desktop z-10 grid md:grid-cols-2 gap-12 items-center">
+<div class="text-left">
+<h2 class="font-label-sm text-tertiary tracking-[0.3em] uppercase mb-4 reveal">2036 Executive Vision</h2>
+<h1 class="font-display-lg text-display-lg text-on-surface mb-6 leading-tight reveal" style="transition-delay: 100ms">REGINA AUVA <br/><span class="text-tertiary gold-glow">IRIS EIRENA</span></h1>
+<p class="font-headline-lg text-on-surface-variant mb-8 reveal" style="transition-delay: 200ms">Future CEO &amp; Visionary Leader</p>
+<div class="h-px w-24 bg-tertiary mb-8 reveal" style="transition-delay: 300ms"></div>
+<p class="font-body-lg text-on-surface-variant max-w-lg mb-10 italic reveal" style="transition-delay: 400ms">"Dream Big, Lead with Integrity, Build a Lasting Legacy."</p>
+<div class="flex gap-4 reveal" style="transition-delay: 500ms">
+<button class="bg-tertiary text-on-tertiary px-8 py-4 rounded-xl font-label-sm uppercase tracking-widest shadow-xl hover:shadow-tertiary/20 transition-all">Explore the Future</button>
+<button class="glass-panel text-on-surface px-8 py-4 rounded-xl font-label-sm uppercase tracking-widest hover:bg-white/10 transition-all">Download CV 2036</button>
+</div>
+</div>
+<div class="relative h-[600px] hidden md:block reveal" style="transition-delay: 300ms">
+<!-- STITCH_THREEJS_START:ANIMATION_3 class="absolute inset-0 w-full h-full" -->
+<div class="absolute inset-0 w-full h-full" style="display:block;">
+<script src="https://ajax.googleapis.com/ajax/libs/threejs/r125/three.min.js"></script>
+<div id="threejs-container-ANIMATION_3" style="width:100%;height:100%"></div>
+<script>
+(function() {
+  const container = document.getElementById('threejs-container-ANIMATION_3');
+  const devicePixelRatio = window.devicePixelRatio || 1;
+  const scene = new THREE.Scene();
+const width = container.clientWidth || window.innerWidth;
+const height = container.clientHeight || window.innerHeight;
+const camera = new THREE.PerspectiveCamera(75, width / height, 0.1, 1000);
+const renderer = new THREE.WebGLRenderer({ alpha: true, antialias: true });
+
+renderer.setSize(width, height);
+container.appendChild(renderer.domElement);
+
+// Gold Ingot Geometry (Simplified)
+const geometry = new THREE.BoxGeometry(2, 0.8, 1);
+// Taper the top slightly for an ingot look
+const positionAttribute = geometry.attributes.position;
+for (let i = 0; i < positionAttribute.count; i++) {
+    const y = positionAttribute.getY(i);
+    if (y > 0) {
+        const x = positionAttribute.getX(i);
+        const z = positionAttribute.getZ(i);
+        positionAttribute.setX(i, x * 0.8);
+        positionAttribute.setZ(i, z * 0.8);
+    }
+}
+
+const material = new THREE.MeshPhongMaterial({
+    color: 0xD4AF37,
+    specular: 0xffffff,
+    shininess: 100,
+});
+
+const ingot = new THREE.Mesh(geometry, material);
+scene.add(ingot);
+
+const light = new THREE.DirectionalLight(0xffffff, 1);
+light.position.set(5, 5, 5).normalize();
+scene.add(light);
+scene.add(new THREE.AmbientLight(0x404040));
+
+camera.position.z = 5;
+
+function animate() {
+    requestAnimationFrame(animate);
+    ingot.rotation.y += 0.01;
+    ingot.rotation.x += 0.005;
+    renderer.render(scene, camera);
+}
+
+window.addEventListener('resize', () => {
+    const w = container.clientWidth || window.innerWidth;
+    const h = container.clientHeight || window.innerHeight;
+    renderer.setSize(w, h);
+    camera.aspect = w / h;
+    camera.updateProjectionMatrix();
+});
+
+animate();
+})();
+</script>
+</div>
+<!-- STITCH_THREEJS_END:ANIMATION_3 -->
+<div class="absolute -bottom-10 -right-10 glass-panel p-8 rounded-2xl">
+<p class="text-tertiary font-headline-lg font-bold">EST. 2036</p>
+<p class="text-on-surface-variant text-label-sm uppercase">Legacy Standard</p>
+</div>
+</div>
+</div>
+</section>
+<!-- About Me -->
+<section class="py-32 px-margin-desktop max-w-container-max mx-auto" id="portfolio">
+<div class="grid md:grid-cols-12 gap-16 items-center">
+<div class="md:col-span-5 reveal">
+<div class="relative aspect-square rounded-3xl overflow-hidden glass-panel p-2">
+<img class="w-full h-full object-cover rounded-2xl" data-alt="A powerful, high-fashion portrait of a female executive in 2036, wearing a structured metallic navy suit with gold accents. She stands in a futuristic boardroom overlooking a neon-lit smart city at dusk. The lighting is dramatic and cinematic, with a soft gold glow reflecting off her professional attire, conveying absolute authority and visionary leadership." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAFpac1ths5f7uJItA9slM1q5DHL0Edgd1YSpkk1E0NgY3UccgnjPZt67djDARxdDeZQJGkYPXSM_WXej8vSa_T9jMG5IUHhjkNUX_n0vbFXP0ixXzE18__8BjlQmJfOHvp1iNx3seCbbP3FVhE3rQOiwJVNjyfvuEELYpbFGEtW7FHl8qGa-vpnYdqeRqWvgASq44lVq1RC3ZhupW6Vv8dSIjv89hkDmjWZnZfG6UQVoErpxlHSRZpZklirmiwyeyByCb0WwFTuQ"/>
+</div>
+</div>
+<div class="md:col-span-7 reveal" style="transition-delay: 200ms">
+<h3 class="font-label-sm text-tertiary tracking-widest uppercase mb-4">The Architect of Excellence</h3>
+<h2 class="font-headline-xl text-on-surface mb-8">Vision as a Future CEO</h2>
+<div class="glass-panel p-10 rounded-3xl space-y-6">
+<p class="font-body-lg text-on-surface-variant leading-relaxed">
+                        By 2036, Regina Auva Iris Eirena has redefined the landscape of corporate leadership. With a foundation built on unwavering integrity and strategic brilliance, she steers multi-billion dollar conglomerates toward sustainable prosperity.
+                    </p>
+<p class="font-body-lg text-on-surface-variant leading-relaxed">
+                        Her leadership philosophy merges high-tech efficiency with human-centric values, ensuring that growth never comes at the expense of culture. As the head of global mining and tech sectors, she continues to push the boundaries of what is possible.
+                    </p>
+<div class="flex items-center gap-4 pt-4">
+<div class="w-12 h-12 rounded-full bg-tertiary flex items-center justify-center">
+<span class="material-symbols-outlined text-on-tertiary" style="font-variation-settings: 'FILL' 1;">verified</span>
+</div>
+<div>
+<p class="font-headline-lg text-tertiary">Regina A.I. Eirena</p>
+<p class="text-label-sm text-on-surface-variant uppercase tracking-widest">Global Chairperson</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Future Vision Timeline -->
+<section class="py-32 bg-surface-container-low overflow-hidden" id="vision">
+<div class="max-w-container-max mx-auto px-margin-desktop">
+<div class="text-center mb-20 reveal">
+<h2 class="font-display-lg-mobile md:font-display-lg text-on-surface mb-4">Strategic Milestones</h2>
+<p class="font-body-lg text-on-surface-variant">The roadmap to 2036 and beyond.</p>
+</div>
+<div class="relative py-12 mask-gradient">
+<div class="timeline-line absolute top-1/2 left-0 w-[200%] h-[1px] -translate-y-1/2"></div>
+<div class="flex gap-16 overflow-x-auto no-scrollbar pb-12 relative">
+<!-- Milestone 1 -->
+<div class="min-w-[300px] space-y-6 reveal" style="transition-delay: 100ms">
+<div class="w-4 h-4 rounded-full bg-tertiary mx-auto relative z-10 shadow-[0_0_10px_#dec29a]"></div>
+<div class="glass-panel p-8 rounded-2xl text-center">
+<h4 class="text-tertiary font-headline-lg">2028</h4>
+<p class="text-on-surface font-bold mb-2">First Sector Entry</p>
+<p class="text-on-surface-variant text-sm">Inauguration of initial regional operations.</p>
+</div>
+</div>
+<!-- Milestone 2 -->
+<div class="min-w-[300px] space-y-6 reveal" style="transition-delay: 200ms">
+<div class="w-4 h-4 rounded-full bg-tertiary mx-auto relative z-10 shadow-[0_0_10px_#dec29a]"></div>
+<div class="glass-panel p-8 rounded-2xl text-center">
+<h4 class="text-tertiary font-headline-lg">2032</h4>
+<p class="text-on-surface font-bold mb-2">CEO Tambang Emas</p>
+<p class="text-on-surface-variant text-sm">Expansion to 10 strategic gold mining branches.</p>
+</div>
+</div>
+<!-- Milestone 3 -->
+<div class="min-w-[300px] space-y-6 reveal" style="transition-delay: 300ms">
+<div class="w-4 h-4 rounded-full bg-tertiary mx-auto relative z-10 shadow-[0_0_10px_#dec29a]"></div>
+<div class="glass-panel p-8 rounded-2xl text-center">
+<h4 class="text-tertiary font-headline-lg">2034</h4>
+<p class="text-on-surface font-bold mb-2">Megah Corp Launch</p>
+<p class="text-on-surface-variant text-sm">Merging tech and luxury into a single conglomerate.</p>
+</div>
+</div>
+<!-- Milestone 4 -->
+<div class="min-w-[300px] space-y-6 reveal" style="transition-delay: 400ms">
+<div class="w-4 h-4 rounded-full bg-tertiary mx-auto relative z-10 shadow-[0_0_10px_#dec29a]"></div>
+<div class="glass-panel p-8 rounded-2xl text-center">
+<h4 class="text-tertiary font-headline-lg">2036</h4>
+<p class="text-on-surface font-bold mb-2">Global Dominance</p>
+<p class="text-on-surface-variant text-sm">1,500+ employees under a unified vision.</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Achievements (Animated Counters) -->
+<section class="py-24 bg-background border-y border-outline-variant/10">
+<div class="max-w-container-max mx-auto px-margin-desktop grid grid-cols-2 md:grid-cols-4 gap-12">
+<div class="text-center reveal">
+<p class="font-display-lg-mobile text-tertiary mb-2">10</p>
+<p class="text-label-sm uppercase tracking-widest text-on-surface-variant">Global Branches</p>
+</div>
+<div class="text-center reveal" style="transition-delay: 100ms">
+<p class="font-display-lg-mobile text-tertiary mb-2">2</p>
+<p class="text-label-sm uppercase tracking-widest text-on-surface-variant">Major Corporations</p>
+</div>
+<div class="text-center reveal" style="transition-delay: 200ms">
+<p class="font-display-lg-mobile text-tertiary mb-2">1500+</p>
+<p class="text-label-sm uppercase tracking-widest text-on-surface-variant">Active Employees</p>
+</div>
+<div class="text-center reveal" style="transition-delay: 300ms">
+<p class="font-display-lg-mobile text-tertiary mb-2">100+</p>
+<p class="text-label-sm uppercase tracking-widest text-on-surface-variant">Strategic Projects</p>
+</div>
+</div>
+</section>
+<!-- Company Section -->
+<section class="py-32 px-margin-desktop max-w-container-max mx-auto">
+<h2 class="font-headline-xl text-on-surface mb-16 text-center reveal">Corporate Ecosystem</h2>
+<div class="grid md:grid-cols-2 gap-12">
+<!-- Card 1 -->
+<div class="group relative overflow-hidden rounded-3xl reveal">
+<div class="absolute inset-0 bg-cover bg-center transition-transform duration-700 group-hover:scale-110" data-alt="A state-of-the-art gold mining facility in a breathtaking mountain range, using clean energy and robotics. The atmosphere is crisp and high-tech, with glowing blue lights on autonomous machinery. The scene is shot with a wide-angle lens, emphasizing the scale and the futuristic, eco-friendly approach to mining." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuB0SVG9UR7o_1QyPUIU9D2Z05JTKDv9pCOClZFa1DwffKLx0HVWYCu3HVA82PM0ZB9YhRPVwXTrdy7d6A9d4NvUyoxBW0_AQRsFkl9w9b3tNcRzYRtmPITB--ziS7Jjtw5YK0Syvkc7rj3ahDtROl15g-4Ggwom6ipYqamDdvRKo62621pX2nAny2eHZWKHyjcqgmp0T--Ddrhj_z38hil99QKZve12WS6fMyOFRdzoSYpZjMv5XEjP5kV79hxXB8kwp7_qMISv-w')"></div>
+<div class="absolute inset-0 bg-gradient-to-t from-primary-container via-primary-container/40 to-transparent"></div>
+<div class="relative p-12 h-[500px] flex flex-col justify-end">
+<h3 class="font-headline-xl text-tertiary mb-4">Gold Mining Corp</h3>
+<p class="font-body-lg text-on-surface-variant mb-8">The standard for ethical and high-yield resource extraction in the 21st century.</p>
+<button class="w-fit glass-panel px-6 py-3 rounded-xl hover:bg-tertiary hover:text-on-tertiary transition-all">View Performance Portfolio</button>
+</div>
+</div>
+<!-- Card 2 -->
+<div class="group relative overflow-hidden rounded-3xl reveal" style="transition-delay: 200ms">
+<div class="absolute inset-0 bg-cover bg-center transition-transform duration-700 group-hover:scale-110" data-alt="The sleek, glass exterior of a high-rise corporate headquarters at night, with 'MEGAH' glowing in elegant golden typography. The building features gardens on every terrace and a neural-network light display on its facade. The aesthetic is ultra-modern luxury, reflecting a corporation that leads in global technology and lifestyle innovation." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuAA_0SBvuaTXR1UM20aLZqvlBikznuer3n0mpWcD1JxzlNd2vfaegAMEw7O5po8WxmPua28uy99q0dlBe0R4lpxXYLCdwWgcyohYi1kSrca49Jfx7sqy2sLqHmbBd65H6IOWiYOMX6EQuWjjmJRUqgnxvW4fimLjOcHNbm2FskfRZDnj06rIRgFU8TGIBg-lotvrNSboWTjn2NukfozlK9_F4SA3Jk6WnPXfN_NDg3PyE6IYmhXQF2e3GYu54AJA7662XzEknapRw')"></div>
+<div class="absolute inset-0 bg-gradient-to-t from-primary-container via-primary-container/40 to-transparent"></div>
+<div class="relative p-12 h-[500px] flex flex-col justify-end">
+<h3 class="font-headline-xl text-tertiary mb-4">Megah Corporation</h3>
+<p class="font-body-lg text-on-surface-variant mb-8">Integrated lifestyle and technology solutions for the elite and the enterprise.</p>
+<button class="w-fit glass-panel px-6 py-3 rounded-xl hover:bg-tertiary hover:text-on-tertiary transition-all">Explore Ventures</button>
+</div>
+</div>
+</div>
+</section>
+<!-- Skills Section -->
+<section class="py-32 bg-surface-container-low" id="expertise">
+<div class="max-w-container-max mx-auto px-margin-desktop">
+<div class="grid md:grid-cols-2 gap-20 items-center">
+<div class="reveal">
+<h2 class="font-headline-xl text-on-surface mb-8">Executive Core <br/>Competencies</h2>
+<p class="font-body-lg text-on-surface-variant mb-12">Honed through a decade of high-stakes decision making and visionary planning.</p>
+<div class="space-y-8">
+<div>
+<div class="flex justify-between mb-2">
+<span class="text-on-surface font-bold">Leadership &amp; Culture</span>
+<span class="text-tertiary">95%</span>
+</div>
+<div class="h-1 bg-outline-variant rounded-full overflow-hidden">
+<div class="h-full bg-tertiary w-[95%] shadow-[0_0_8px_#dec29a]"></div>
+</div>
+</div>
+<div>
+<div class="flex justify-between mb-2">
+<span class="text-on-surface font-bold">Strategic Expansion</span>
+<span class="text-tertiary">93%</span>
+</div>
+<div class="h-1 bg-outline-variant rounded-full overflow-hidden">
+<div class="h-full bg-tertiary w-[93%] shadow-[0_0_8px_#dec29a]"></div>
+</div>
+</div>
+<div>
+<div class="flex justify-between mb-2">
+<span class="text-on-surface font-bold">Technological Integration</span>
+<span class="text-tertiary">90%</span>
+</div>
+<div class="h-1 bg-outline-variant rounded-full overflow-hidden">
+<div class="h-full bg-tertiary w-[90%] shadow-[0_0_8px_#dec29a]"></div>
+</div>
+</div>
+</div>
+</div>
+<div class="grid grid-cols-2 gap-8">
+<div class="glass-panel p-8 rounded-3xl text-center reveal" style="transition-delay: 100ms">
+<div class="w-24 h-24 border-4 border-tertiary rounded-full flex items-center justify-center mx-auto mb-4 relative">
+<span class="text-headline-lg text-on-surface">95</span>
+<div class="absolute inset-0 border-4 border-tertiary/20 animate-ping rounded-full"></div>
+</div>
+<p class="text-label-sm uppercase text-on-surface-variant">Visionary Strategy</p>
+</div>
+<div class="glass-panel p-8 rounded-3xl text-center reveal" style="transition-delay: 200ms">
+<div class="w-24 h-24 border-4 border-tertiary rounded-full flex items-center justify-center mx-auto mb-4">
+<span class="text-headline-lg text-on-surface">98</span>
+</div>
+<p class="text-label-sm uppercase text-on-surface-variant">Integrity Index</p>
+</div>
+<div class="glass-panel p-8 rounded-3xl text-center reveal" style="transition-delay: 300ms">
+<div class="w-24 h-24 border-4 border-tertiary rounded-full flex items-center justify-center mx-auto mb-4">
+<span class="text-headline-lg text-on-surface">92</span>
+</div>
+<p class="text-label-sm uppercase text-on-surface-variant">Global Reach</p>
+</div>
+<div class="glass-panel p-8 rounded-3xl text-center reveal" style="transition-delay: 400ms">
+<div class="w-24 h-24 border-4 border-tertiary rounded-full flex items-center justify-center mx-auto mb-4">
+<span class="text-headline-lg text-on-surface">96</span>
+</div>
+<p class="text-label-sm uppercase text-on-surface-variant">Innovation</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Roadmap (Vertical Timeline) -->
+<section class="py-32 px-margin-desktop max-w-container-max mx-auto" id="timeline">
+<h2 class="font-headline-xl text-on-surface mb-20 text-center reveal">Executive Roadmap</h2>
+<div class="relative">
+<div class="absolute left-1/2 top-0 bottom-0 w-px bg-outline-variant -translate-x-1/2 hidden md:block"></div>
+<div class="space-y-24">
+<!-- Year 2026 -->
+<div class="relative grid md:grid-cols-2 gap-8 items-center reveal">
+<div class="text-right pr-12 hidden md:block">
+<h3 class="font-headline-lg text-tertiary">2026</h3>
+<p class="text-on-surface-variant">The Foundation of Leadership</p>
+</div>
+<div class="absolute left-1/2 -translate-x-1/2 w-4 h-4 bg-tertiary rounded-full z-10 hidden md:block shadow-[0_0_15px_#dec29a]"></div>
+<div class="glass-panel p-10 rounded-3xl md:ml-12">
+<h4 class="font-headline-lg text-on-surface mb-2 md:hidden">2026</h4>
+<p class="text-on-surface font-bold text-lg mb-4">Operational Blueprinting</p>
+<p class="text-on-surface-variant">Laying the academic and early professional groundwork for global conglomerates. Focus on strategic management and resource ethics.</p>
+</div>
+</div>
+<!-- Year 2030 -->
+<div class="relative grid md:grid-cols-2 gap-8 items-center reveal" style="transition-delay: 200ms">
+<div class="glass-panel p-10 rounded-3xl md:mr-12 order-2 md:order-1">
+<h4 class="font-headline-lg text-on-surface mb-2 md:hidden">2030</h4>
+<p class="text-on-surface font-bold text-lg mb-4">Regional Expansion</p>
+<p class="text-on-surface-variant">Securing 5 regional nodes in Southeast Asia. Implementation of AI-driven logistics and ethical mining protocols.</p>
+</div>
+<div class="absolute left-1/2 -translate-x-1/2 w-4 h-4 bg-tertiary rounded-full z-10 hidden md:block shadow-[0_0_15px_#dec29a]"></div>
+<div class="text-left pl-12 order-1 md:order-2 hidden md:block">
+<h3 class="font-headline-lg text-tertiary">2030</h3>
+<p class="text-on-surface-variant">Growth Acceleration Phase</p>
+</div>
+</div>
+<!-- Year 2036 -->
+<div class="relative grid md:grid-cols-2 gap-8 items-center reveal" style="transition-delay: 400ms">
+<div class="text-right pr-12 hidden md:block">
+<h3 class="font-headline-lg text-tertiary">2036</h3>
+<p class="text-on-surface-variant">The Pinnacle Legacy</p>
+</div>
+<div class="absolute left-1/2 -translate-x-1/2 w-4 h-4 bg-tertiary rounded-full z-10 hidden md:block shadow-[0_0_15px_#dec29a]"></div>
+<div class="glass-panel p-10 rounded-3xl md:ml-12">
+<h4 class="font-headline-lg text-on-surface mb-2 md:hidden">2036</h4>
+<p class="text-on-surface font-bold text-lg mb-4">CEO Megah &amp; Gold Mining</p>
+<p class="text-on-surface-variant">Leading 1500+ employees. Established as a benchmark for visionary business excellence and societal impact.</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Gallery Grid -->
+<section class="py-32 bg-surface-container-low">
+<div class="max-w-container-max mx-auto px-margin-desktop">
+<h2 class="font-headline-xl text-on-surface mb-16 text-center reveal">The Aesthetic of Success</h2>
+<div class="grid grid-cols-2 md:grid-cols-4 gap-6">
+<div class="aspect-square overflow-hidden rounded-2xl reveal group">
+<img class="w-full h-full object-cover transition-all duration-500 group-hover:scale-110 group-hover:blur-[2px]" data-alt="A macro shot of pure gold crystals shimmering under soft studio lighting. The focus is incredibly sharp, capturing the raw, geometric beauty of the mineral. The lighting is warm and expensive, symbolizing the core focus of the Gold Mining Corporation with a refined, artistic sensibility." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDY6BAvAFnheJxotQ7jiZm7Dvp14u4OvJwUF9kKcDPXwABoHF5z4GxAl3bECgovn-njyarHfNP2RR4J1kDCGPcn3lFkdOqTFbhfPdl39q1DCFn5AsN1jOAG4tyTcD3NRQ9EoPnJsdTZzg5k_ccINBeTMWr5ov9-dm6gog0-2qao0ILrtqNuBIO92IPMM3kScWE1a95_uAcvi8W_1XAMVFCsOiN8lUAoiPjYTjvoaeLQheF3pkU7BF6w939ZW8ks0SIj9-wxMR1K3A"/>
+</div>
+<div class="aspect-[4/5] md:col-span-1 md:row-span-2 overflow-hidden rounded-2xl reveal group" style="transition-delay: 100ms">
+<img class="w-full h-full object-cover transition-all duration-500 group-hover:scale-110 group-hover:blur-[2px]" data-alt="A futuristic executive office in 2036 with floor-to-ceiling windows showing a digital city skyline. A minimalist desk holds a single holographic interface. The palette is deep navy, charcoal, and brushed gold. The atmosphere is quiet, powerful, and impeccably organized, reflecting Regina's working environment." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBwvq_0HmfIXleGBQzrGGYAyZHf3N4ehW9yX8rNf86iAkkd6HQ90aS6v6ft0LjPa1yw4SWa4cFbrKeMfz_D2oYqnPGdqiuvQFxqLFxEG3EL5kR_-DsifVfXENSh-ZuEGcdbcuT2mhtig7_o2-78xpwMPd5rJ9uDBBANXPsCwchm9qSsGxTwASkzGgmFb5NIc3XwtoM-3gGWSaWePxfTSPMjik7hpB-YStwRMMDvWXu-r1QBHvUNRMRjFMHb0pw1RgVGNvSMkacL4w"/>
+</div>
+<div class="aspect-square overflow-hidden rounded-2xl reveal group" style="transition-delay: 200ms">
+<img class="w-full h-full object-cover transition-all duration-500 group-hover:scale-110 group-hover:blur-[2px]" data-alt="A close-up of a high-tech timepiece or neural interface worn on a wrist, featuring a gold and titanium finish. The design is elegant and understated, showing a data visualization of global market trends. The lighting catches the metallic edges perfectly, conveying a sense of precision and advanced capability." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAS2_JGpueDJ9fynEpvSrsE7waP62LEb0M-AbTOyTPSYDmgCdGht9Nfq52nk0ZusXXv2CoWc-7Sto6f4V9jLlpa5sgY-DTtES9DDz_K3gEl5DfEqpiFd0PlnhLqTs0UpZ4srHQkxxm09SPBiQOdNSlEISjfg_s8L89Sgii_KZwGImlPTJQko7Phee3HhEtE93XQzAFHZBR6Aew1TBSeAFkXaUogVM8awuZp52dtsIvKVMA07py3WIJZgkaKO8Yffr03pXe6dy_4Sw"/>
+</div>
+<div class="aspect-square overflow-hidden rounded-2xl reveal group" style="transition-delay: 300ms">
+<img class="w-full h-full object-cover transition-all duration-500 group-hover:scale-110 group-hover:blur-[2px]" data-alt="An abstract visualization of a neural network or global connectivity map using fine golden threads of light against a deep black background. The threads are intricate and glowing, representing the complex strategic networks managed by Megah Corporation in 2036." src="https://lh3.googleusercontent.com/aida-public/AB6AXuABfb-UrUj1VR6Swj_czNda0f1XgOmz3dFBY-cBG8GfNWNZJmGrWFbAplRcXsBhsqKrjhw2KMwB9GQjK-wr-VyjsgZ5G5oDC478ZtY7abmdE86tV8XGng_IlHL1gINZU-4A2ldoRNsVOWNbUJkuxcSt91i5j4phHoSJvGJwCO8uN20Ieme8KOD3mjFalc9CToc4Dn5bfTGICAXT1flnyvLHN4aNeVRrGLsL1dfMTVG4ifkJwf1V1BrfVMM70SBO8jnrZiR9pBkhyQ"/>
+</div>
+<div class="aspect-square overflow-hidden rounded-2xl reveal group" style="transition-delay: 400ms">
+<img class="w-full h-full object-cover transition-all duration-500 group-hover:scale-110 group-hover:blur-[2px]" data-alt="A sophisticated gala event in 2036, with guests in elegant, high-tech formal wear. The room is decorated with floating floral arrangements and warm, ambient golden lighting. The mood is one of exclusive celebration and high-society networking at a Megah Corp annual event." src="https://lh3.googleusercontent.com/aida-public/AB6AXuD0-akcxCbej6O7o_XDPJMpGWgr45Z5-zvfGFDrXb7vqkqX_Lz9gBuizwjTUx4qeekY1SPdFnb1G-KPOCeOKNjt8GvuEEYQXGgA6mMomvL-ZtMamWLUguDNP6l8IcjFL1j3iwx2Fvtod2oH7is093peiwpXf6-KGBSdAtJTf63MqdSmKvt-bBNPrFYpLiowzGMSFmcMoNleVYw3fNtmLTCw9WR3quUJoVww-35q9vtb54z6f1PYSMiaYf0KMZkdOXZHC0dO7zn9OQ"/>
+</div>
+<div class="aspect-square overflow-hidden rounded-2xl reveal group" style="transition-delay: 500ms">
+<img class="w-full h-full object-cover transition-all duration-500 group-hover:scale-110 group-hover:blur-[2px]" data-alt="A modern boardroom meeting where diverse executives are interacting with a 3D data visualization hovering over the table. The focus is on collaboration and innovation. The style is high-key and professional, with a palette of blues, whites, and gold accents." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDuSSSQvYQw0VpNovnTCoRWG2AnlRdd06UO9BR340BWMBQmAbuZg7y7LmcxiE6wTwdzjne8Kp2XPf8FN1AMJUJPhL1OF3CiB0APWE-0wJVP_UcbHiPyGopSF_ROiVucgqDI6qDm9xM1WAxb0LiYgTOGfzYv0VprgPtwZNO5asRMvruVCxaEA-1tM3DsXB8jRWI1JNINFT5vKRRh_XySJYOxB79MIb5Zc3vxkXL9asG1tZk7GAjSckS6w9GILCYRsmlbX5mIohv0zQ"/>
+</div>
+</div>
+</div>
+</section>
+<!-- Testimonial Slider -->
+<section class="py-32 bg-primary-container relative overflow-hidden">
+<div class="max-w-3xl mx-auto px-margin-mobile text-center relative z-10">
+<span class="material-symbols-outlined text-tertiary text-6xl mb-8" style="font-variation-settings: 'FILL' 1;">format_quote</span>
+<div class="transition-opacity duration-500 opacity-100" id="testimonial-container">
+<p class="font-headline-lg text-on-surface mb-8 italic">"Regina's vision for 2036 isn't just about profit; it's about pioneering a new era of integrity-driven leadership that the world desperately needs."</p>
+<p class="font-label-sm uppercase tracking-[0.2em] text-tertiary">Senior Board Member, Global Ethics Commission</p>
+</div>
+</div>
+</section>
+<!-- Contact Form -->
+<section class="py-32 px-margin-desktop max-w-container-max mx-auto" id="connect">
+<div class="grid md:grid-cols-2 gap-16">
+<div class="reveal">
+<h2 class="font-headline-xl text-on-surface mb-8">Initiate Partnership</h2>
+<p class="font-body-lg text-on-surface-variant mb-12">Connect with the future of global leadership. Whether it's a venture query or a visionary collaboration, we welcome dialogue.</p>
+<div class="space-y-6">
+<div class="flex items-center gap-6 group">
+<div class="w-12 h-12 rounded-xl glass-panel flex items-center justify-center text-tertiary group-hover:bg-tertiary group-hover:text-on-tertiary transition-colors">
+<span class="material-symbols-outlined">mail</span>
+</div>
+<p class="text-on-surface font-body-lg">visionary@regina-eirena.com</p>
+</div>
+<div class="flex items-center gap-6 group">
+<div class="w-12 h-12 rounded-xl glass-panel flex items-center justify-center text-tertiary group-hover:bg-tertiary group-hover:text-on-tertiary transition-colors">
+<span class="material-symbols-outlined">public</span>
+</div>
+<p class="text-on-surface font-body-lg">Jakarta | Global Digital Presence</p>
+</div>
+</div>
+<div class="flex gap-4 mt-12">
+<a class="w-10 h-10 rounded-full glass-panel flex items-center justify-center text-tertiary hover:scale-110 transition-transform" href="#">
+<span class="material-symbols-outlined">link</span>
+</a>
+<a class="w-10 h-10 rounded-full glass-panel flex items-center justify-center text-tertiary hover:scale-110 transition-transform" href="#">
+<span class="material-symbols-outlined">share</span>
+</a>
+</div>
+</div>
+<div class="glass-panel p-10 rounded-3xl reveal" style="transition-delay: 200ms">
+<form class="space-y-6">
+<div class="space-y-2">
+<label class="text-label-sm uppercase tracking-widest text-on-surface-variant">Your Name</label>
+<input class="w-full bg-background/50 border-outline-variant/30 rounded-xl px-6 py-4 text-on-surface focus:border-tertiary focus:ring-0 transition-all" placeholder="Honorable Guest" type="text"/>
+</div>
+<div class="space-y-2">
+<label class="text-label-sm uppercase tracking-widest text-on-surface-variant">Sector of Interest</label>
+<select class="w-full bg-background/50 border-outline-variant/30 rounded-xl px-6 py-4 text-on-surface focus:border-tertiary focus:ring-0 transition-all">
+<option>Mining Operations</option>
+<option>Corporate Strategy</option>
+<option>Philanthropic Vision</option>
+<option>Partnership Inquiries</option>
+</select>
+</div>
+<div class="space-y-2">
+<label class="text-label-sm uppercase tracking-widest text-on-surface-variant">Executive Brief</label>
+<textarea class="w-full bg-background/50 border-outline-variant/30 rounded-xl px-6 py-4 text-on-surface focus:border-tertiary focus:ring-0 transition-all" placeholder="Detail your vision for collaboration..." rows="4"></textarea>
+</div>
+<button class="w-full bg-tertiary text-on-tertiary font-label-sm uppercase tracking-[0.2em] py-5 rounded-xl hover:shadow-[0_0_20px_#dec29a33] transition-all active:scale-95">Send Secure Message</button>
+</form>
+</div>
+</div>
+</section>
+<!-- Footer -->
+<footer class="w-full py-16 border-t border-on-surface/10 bg-background">
+<div class="flex flex-col items-center gap-8 px-margin-desktop max-w-container-max mx-auto text-center">
+<span class="font-headline-xl text-headline-xl text-tertiary font-bold tracking-tighter">Regina Auva Iris Eirena</span>
+<div class="flex flex-wrap justify-center gap-8 text-on-surface-variant font-label-sm uppercase tracking-widest">
+<a class="hover:text-tertiary transition-colors duration-300" href="#">Privacy Policy</a>
+<a class="hover:text-tertiary transition-colors duration-300" href="#">Terms of Excellence</a>
+<a class="hover:text-tertiary transition-colors duration-300" href="#">Neural Interface Specs</a>
+</div>
+<p class="font-label-sm text-label-sm text-on-surface-variant opacity-80">
+                © 2036 Regina Auva Iris Eirena. All Rights Reserved. Visionary Leadership.
+            </p>
+</div>
+</footer>
+<script>
+        // Scroll Reveal Animation
+        const reveals = document.querySelectorAll('.reveal');
+        
+        const revealOnScroll = () => {
+            reveals.forEach(el => {
+                const windowHeight = window.innerHeight;
+                const elementTop = el.getBoundingClientRect().top;
+                const elementVisible = 150;
+                if (elementTop < windowHeight - elementVisible) {
+                    el.classList.add('active');
+                }
+            });
+        };
+
+        window.addEventListener('scroll', revealOnScroll);
+        revealOnScroll(); // Trigger initial
+
+        // Testimonial Auto-slider Logic
+        const testimonials = [
+            {
+                text: "Regina's vision for 2036 isn't just about profit; it's about pioneering a new era of integrity-driven leadership that the world desperately needs.",
+                author: "Senior Board Member, Global Ethics Commission"
+            },
+            {
+                text: "The scale of Megah Corporation's 2036 footprint is a testament to Regina's unparalleled strategic foresight and resilience.",
+                author: "CEO, Tech Horizon Alliance"
+            },
+            {
+                text: "Leadership in the mining sector required a revolutionary shift. Regina provided that catalyst and built a legacy that will last generations.",
+                author: "Director, Sustainable Resource Global"
+            }
+        ];
+
+        let currentTestimonial = 0;
+        const testimonialContainer = document.getElementById('testimonial-container');
+
+        setInterval(() => {
+            testimonialContainer.style.opacity = 0;
+            setTimeout(() => {
+                currentTestimonial = (currentTestimonial + 1) % testimonials.length;
+                testimonialContainer.innerHTML = `
+                    <p class="font-headline-lg text-on-surface mb-8 italic">"${testimonials[currentTestimonial].text}"</p>
+                    <p class="font-label-sm uppercase tracking-[0.2em] text-tertiary">${testimonials[currentTestimonial].author}</p>
+                `;
+                testimonialContainer.style.opacity = 1;
+            }, 500);
+        }, 5000);
+
+        // Smooth active navigation highlight (Simple version)
+        window.addEventListener('scroll', () => {
+            const navLinks = document.querySelectorAll('nav a');
+            const fromTop = window.scrollY + 100;
+
+            navLinks.forEach(link => {
+                const section = document.querySelector(link.getAttribute('href'));
+                if (section && section.offsetTop <= fromTop && section.offsetTop + section.offsetHeight > fromTop) {
+                    link.classList.add('text-tertiary', 'border-b-2', 'border-tertiary', 'pb-1');
+                    link.classList.remove('text-on-surface-variant');
+                } else {
+                    link.classList.remove('text-tertiary', 'border-b-2', 'border-tertiary', 'pb-1');
+                    link.classList.add('text-on-surface-variant');
+                }
+            });
+        });
+    </script>
+</body></html>
